@@ -1,0 +1,17 @@
+{
+  "name": "shiftbridge-api",
+  "version": "1.0.0",
+  "description": "ShiftBridge webhook receiver + API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": ["shiftbridge", "shift", "marketplace"],
+  "author": "Jasper Schreiber",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "stripe": "^13.0.0"
+  }
+}
